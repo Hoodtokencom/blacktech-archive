@@ -5057,5 +5057,536 @@
     },
     "trigger": "scheduled-check (auto)",
     "blockchain_block": null
+  },
+  {
+    "id": 249,
+    "timestamp": "2026-11-08T18:00:49.190176+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_catalog.json",
+    "action": "MODIFY",
+    "hash_before": "76c0d5308374259fe398481ec86ce535fb07542a0392932ed61b1442e999fa2d",
+    "hash_after": "918b2b8f8736ba2e0b014066ad1ffecae21e92dd580b443b537f70176a166a11",
+    "diff_summary": {
+      "lines_added": 220,
+      "lines_removed": 12,
+      "filesize_before": 0,
+      "filesize_after": 7573369,
+      "key_changes": [
+        "Contains 67 function(s)",
+        "Contains 92 class(s)",
+        "Contains 939 import(s)",
+        "Contains 136 shebang/executable(s)"
+      ]
+    },
+    "trigger": "scheduled-check",
+    "blockchain_block": 13310
+  },
+  {
+    "id": 250,
+    "timestamp": "2026-11-08T18:00:49.331424+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_code_changelog.json",
+    "action": "MODIFY",
+    "hash_before": "8684144de18864880851cf601d547775b5a65c2aca7a2f64842c6dfaf7c2e37f",
+    "hash_after": "abc00f110aadfc4e45a8558056a63a22960d8ee410a17d3a40feaec6ff5f0c21",
+    "diff_summary": {
+      "lines_added": 256,
+      "lines_removed": 0,
+      "filesize_before": 0,
+      "filesize_after": 170398,
+      "key_changes": []
+    },
+    "trigger": "scheduled-check (auto)",
+    "blockchain_block": null
+  },
+  {
+    "id": 251,
+    "timestamp": "2026-11-08T18:00:49.808182+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_blockchain.json",
+    "action": "MODIFY",
+    "hash_before": "b1e1df13a199209e452d3541c3b215b837e203b231ccca047af9f72af788f319",
+    "hash_after": "582733d35cf191e6d24c0e44f8aaadc9406101acee5469749b9fb7bba312bb44",
+    "diff_summary": {
+      "lines_added": 600,
+      "lines_removed": 0,
+      "filesize_before": 0,
+      "filesize_after": 6238645,
+      "key_changes": []
+    },
+    "trigger": "scheduled-check (auto)",
+    "blockchain_block": null
+  },
+  {
+    "id": 252,
+    "timestamp": "2026-11-09T18:00:39.584544+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_catalog.json",
+    "action": "MODIFY",
+    "hash_before": "918b2b8f8736ba2e0b014066ad1ffecae21e92dd580b443b537f70176a166a11",
+    "hash_after": "92a5aa659b7c7332e1cc5bdcb7ed663964df2b01c3275a66af6670ef4ae7d659",
+    "diff_summary": {
+      "lines_added": 236,
+      "lines_removed": 15,
+      "filesize_before": 0,
+      "filesize_after": 7574038,
+      "key_changes": [
+        "Contains 67 function(s)",
+        "Contains 92 class(s)",
+        "Contains 939 import(s)",
+        "Contains 136 shebang/executable(s)"
+      ]
+    },
+    "trigger": "scheduled-check",
+    "blockchain_block": 13320
+  },
+  {
+    "id": 253,
+    "timestamp": "2026-11-09T18:00:39.649053+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_code_changelog.json",
+    "action": "MODIFY",
+    "hash_before": "abc00f110aadfc4e45a8558056a63a22960d8ee410a17d3a40feaec6ff5f0c21",
+    "hash_after": "1b650c2ca3e0a3edc61f766dad36654cbad3ed4c495d12375516407740f3f00b",
+    "diff_summary": {
+      "lines_added": 315,
+      "lines_removed": 0,
+      "filesize_before": 0,
+      "filesize_after": 172400,
+      "key_changes": []
+    },
+    "trigger": "scheduled-check (auto)",
+    "blockchain_block": null
+  },
+  {
+    "id": 254,
+    "timestamp": "2026-11-09T18:00:39.882006+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_blockchain.json",
+    "action": "MODIFY",
+    "hash_before": "582733d35cf191e6d24c0e44f8aaadc9406101acee5469749b9fb7bba312bb44",
+    "hash_after": "7199efc1da051e6bf67ac149430f24f7dbc93acf6959f8b3fff00785822cc91f",
+    "diff_summary": {
+      "lines_added": 720,
+      "lines_removed": 0,
+      "filesize_before": 0,
+      "filesize_after": 6243357,
+      "key_changes": []
+    },
+    "trigger": "scheduled-check (auto)",
+    "blockchain_block": null
+  },
+  {
+    "id": 255,
+    "timestamp": "2026-11-10T18:00:40.177395+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_catalog.json",
+    "action": "MODIFY",
+    "hash_before": "92a5aa659b7c7332e1cc5bdcb7ed663964df2b01c3275a66af6670ef4ae7d659",
+    "hash_after": "e64920f8b06ba342efe38a9dd339642df1771ca6b8e41131c2d4f4ab176508b8",
+    "diff_summary": {
+      "lines_added": 340,
+      "lines_removed": 15,
+      "filesize_before": 0,
+      "filesize_after": 7578242,
+      "key_changes": [
+        "Contains 67 function(s)",
+        "Contains 92 class(s)",
+        "Contains 939 import(s)",
+        "Contains 136 shebang/executable(s)"
+      ]
+    },
+    "trigger": "scheduled-check",
+    "blockchain_block": 13336
+  },
+  {
+    "id": 256,
+    "timestamp": "2026-11-10T18:00:40.246487+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_code_changelog.json",
+    "action": "MODIFY",
+    "hash_before": "1b650c2ca3e0a3edc61f766dad36654cbad3ed4c495d12375516407740f3f00b",
+    "hash_after": "e3be2b7340237dd681198a30bb8b4e4b102e2b04c88cddb9e1613ac98d83be04",
+    "diff_summary": {
+      "lines_added": 374,
+      "lines_removed": 0,
+      "filesize_before": 0,
+      "filesize_after": 174402,
+      "key_changes": []
+    },
+    "trigger": "scheduled-check (auto)",
+    "blockchain_block": null
+  },
+  {
+    "id": 257,
+    "timestamp": "2026-11-10T18:00:40.458194+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_blockchain.json",
+    "action": "MODIFY",
+    "hash_before": "7199efc1da051e6bf67ac149430f24f7dbc93acf6959f8b3fff00785822cc91f",
+    "hash_after": "774409d9823c800a15dcfd2b06313dae9ab3a69e92063566f294e586e94363e2",
+    "diff_summary": {
+      "lines_added": 912,
+      "lines_removed": 0,
+      "filesize_before": 0,
+      "filesize_after": 6251281,
+      "key_changes": []
+    },
+    "trigger": "scheduled-check (auto)",
+    "blockchain_block": null
+  },
+  {
+    "id": 258,
+    "timestamp": "2026-11-11T18:00:04.176730+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_catalog.json",
+    "action": "MODIFY",
+    "hash_before": "e64920f8b06ba342efe38a9dd339642df1771ca6b8e41131c2d4f4ab176508b8",
+    "hash_after": "29895d2d5784b3f20c504734533c401eb9a483f304416fa9bb711624cebda2d9",
+    "diff_summary": {
+      "lines_added": 340,
+      "lines_removed": 15,
+      "filesize_before": 0,
+      "filesize_after": 7578242,
+      "key_changes": [
+        "Contains 67 function(s)",
+        "Contains 92 class(s)",
+        "Contains 939 import(s)",
+        "Contains 136 shebang/executable(s)"
+      ]
+    },
+    "trigger": "scheduled-check",
+    "blockchain_block": 13344
+  },
+  {
+    "id": 259,
+    "timestamp": "2026-11-11T18:00:04.286060+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_code_changelog.json",
+    "action": "MODIFY",
+    "hash_before": "e3be2b7340237dd681198a30bb8b4e4b102e2b04c88cddb9e1613ac98d83be04",
+    "hash_after": "a0b1143638c883862b794319d9d411b3438bbc731f7e149a13438e6d20065d60",
+    "diff_summary": {
+      "lines_added": 433,
+      "lines_removed": 0,
+      "filesize_before": 0,
+      "filesize_after": 176404,
+      "key_changes": []
+    },
+    "trigger": "scheduled-check (auto)",
+    "blockchain_block": null
+  },
+  {
+    "id": 260,
+    "timestamp": "2026-11-11T18:00:05.057917+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_blockchain.json",
+    "action": "MODIFY",
+    "hash_before": "774409d9823c800a15dcfd2b06313dae9ab3a69e92063566f294e586e94363e2",
+    "hash_after": "8e5a9c9aee8dc9588d0e9def80c017a3c31aabdd5e65b8bc8d737d3b39161bdb",
+    "diff_summary": {
+      "lines_added": 1008,
+      "lines_removed": 0,
+      "filesize_before": 0,
+      "filesize_after": 6254977,
+      "key_changes": []
+    },
+    "trigger": "scheduled-check (auto)",
+    "blockchain_block": null
+  },
+  {
+    "id": 261,
+    "timestamp": "2026-11-12T18:00:57.292255+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_catalog.json",
+    "action": "MODIFY",
+    "hash_before": "29895d2d5784b3f20c504734533c401eb9a483f304416fa9bb711624cebda2d9",
+    "hash_after": "5b9e78186842ecf3fbdabaa559c35cc6150b2be1ea4e3a1da54e7ac4a54b6d2e",
+    "diff_summary": {
+      "lines_added": 340,
+      "lines_removed": 15,
+      "filesize_before": 0,
+      "filesize_after": 7578242,
+      "key_changes": [
+        "Contains 67 function(s)",
+        "Contains 92 class(s)",
+        "Contains 939 import(s)",
+        "Contains 136 shebang/executable(s)"
+      ]
+    },
+    "trigger": "scheduled-check",
+    "blockchain_block": 13352
+  },
+  {
+    "id": 262,
+    "timestamp": "2026-11-12T18:00:57.584061+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_code_changelog.json",
+    "action": "MODIFY",
+    "hash_before": "a0b1143638c883862b794319d9d411b3438bbc731f7e149a13438e6d20065d60",
+    "hash_after": "1da6966073a33d3a113ac7ba3aee19723765d396889691023ed4d2bf44ca65f5",
+    "diff_summary": {
+      "lines_added": 492,
+      "lines_removed": 0,
+      "filesize_before": 0,
+      "filesize_after": 178407,
+      "key_changes": []
+    },
+    "trigger": "scheduled-check (auto)",
+    "blockchain_block": null
+  },
+  {
+    "id": 263,
+    "timestamp": "2026-11-12T18:00:58.076606+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_blockchain.json",
+    "action": "MODIFY",
+    "hash_before": "8e5a9c9aee8dc9588d0e9def80c017a3c31aabdd5e65b8bc8d737d3b39161bdb",
+    "hash_after": "1c9de6ac86741ec2f21cc2264fe27ca1eace7c860b876a33a86b40e1853a2f3d",
+    "diff_summary": {
+      "lines_added": 1104,
+      "lines_removed": 0,
+      "filesize_before": 0,
+      "filesize_after": 6258673,
+      "key_changes": []
+    },
+    "trigger": "scheduled-check (auto)",
+    "blockchain_block": null
+  },
+  {
+    "id": 264,
+    "timestamp": "2026-11-13T13:05:39.827500+00:00",
+    "who": "cron-pipeline",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_brain_pull.py",
+    "action": "MODIFY",
+    "hash_before": "0dc2590b97e8b76b9dca85c6e006774321e82b51f137026dfb10b98fd7962f73",
+    "hash_after": "2fd393fec346f0614e90a272d3c78abcf395c44944da5459700e4a616fe36a18",
+    "diff_summary": {
+      "lines_added": 21,
+      "lines_removed": 13,
+      "filesize_before": 0,
+      "filesize_after": 16678,
+      "key_changes": [
+        "Contains 11 function(s)",
+        "Contains 12 import(s)",
+        "Contains 3 blockchain reference(s)",
+        "Contains 1 shebang/executable(s)"
+      ]
+    },
+    "trigger": "brain-pull-pagination-fix",
+    "blockchain_block": 13360
+  },
+  {
+    "id": 265,
+    "timestamp": "2026-11-13T13:05:39.877764+00:00",
+    "who": "cron-pipeline",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_code_changelog.json",
+    "action": "MODIFY",
+    "hash_before": "1da6966073a33d3a113ac7ba3aee19723765d396889691023ed4d2bf44ca65f5",
+    "hash_after": "9595b2bfd2f51c166a81126e4af16d74973ed83603d434b006c843ba82fdeb3e",
+    "diff_summary": {
+      "lines_added": 551,
+      "lines_removed": 0,
+      "filesize_before": 0,
+      "filesize_after": 180428,
+      "key_changes": []
+    },
+    "trigger": "brain-pull-pagination-fix (auto)",
+    "blockchain_block": null
+  },
+  {
+    "id": 266,
+    "timestamp": "2026-11-13T13:05:40.042864+00:00",
+    "who": "cron-pipeline",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_blockchain.json",
+    "action": "MODIFY",
+    "hash_before": "1c9de6ac86741ec2f21cc2264fe27ca1eace7c860b876a33a86b40e1853a2f3d",
+    "hash_after": "eabe15c8257e59ba0903b44230adc33c9f55e46d6581888d0fb7f136bc071812",
+    "diff_summary": {
+      "lines_added": 1200,
+      "lines_removed": 0,
+      "filesize_before": 0,
+      "filesize_after": 6262380,
+      "key_changes": []
+    },
+    "trigger": "brain-pull-pagination-fix (auto)",
+    "blockchain_block": null
+  },
+  {
+    "id": 267,
+    "timestamp": "2026-11-13T13:05:40.486114+00:00",
+    "who": "cron-pipeline",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_drive_list.py",
+    "action": "CREATE",
+    "hash_before": null,
+    "hash_after": "0d28c1cd599d86b02bfb0a60e8c5028d7ea759d0dd7bebfe5cbc639357bcabed",
+    "diff_summary": {
+      "lines_added": 104,
+      "lines_removed": 0,
+      "filesize_before": 0,
+      "filesize_after": 3593,
+      "key_changes": [
+        "File has 104 lines, 3593 bytes",
+        "Contains 3 function(s)",
+        "Contains 4 import(s)",
+        "Contains 1 shebang/executable(s)"
+      ]
+    },
+    "trigger": "brain-pull-pagination-fix",
+    "blockchain_block": 13361
+  },
+  {
+    "id": 268,
+    "timestamp": "2026-11-13T13:05:40.511768+00:00",
+    "who": "cron-pipeline",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_code_changelog.json",
+    "action": "MODIFY",
+    "hash_before": "9595b2bfd2f51c166a81126e4af16d74973ed83603d434b006c843ba82fdeb3e",
+    "hash_after": "54b2e070d4cc9281926bfc59f413896a0bcd92da38422ef062235db41e2b29ad",
+    "diff_summary": {
+      "lines_added": 610,
+      "lines_removed": 0,
+      "filesize_before": 0,
+      "filesize_after": 182398,
+      "key_changes": []
+    },
+    "trigger": "brain-pull-pagination-fix (auto)",
+    "blockchain_block": null
+  },
+  {
+    "id": 269,
+    "timestamp": "2026-11-13T13:05:40.670042+00:00",
+    "who": "cron-pipeline",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_blockchain.json",
+    "action": "MODIFY",
+    "hash_before": "eabe15c8257e59ba0903b44230adc33c9f55e46d6581888d0fb7f136bc071812",
+    "hash_after": "2baad182ecb6ac5924057ac246348e93bf9b1d5cae1d68fba9457e9c6b36dfc6",
+    "diff_summary": {
+      "lines_added": 1212,
+      "lines_removed": 0,
+      "filesize_before": 0,
+      "filesize_after": 6262824,
+      "key_changes": []
+    },
+    "trigger": "brain-pull-pagination-fix (auto)",
+    "blockchain_block": null
+  },
+  {
+    "id": 270,
+    "timestamp": "2026-11-13T18:01:01.081462+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_catalog.json",
+    "action": "MODIFY",
+    "hash_before": "5b9e78186842ecf3fbdabaa559c35cc6150b2be1ea4e3a1da54e7ac4a54b6d2e",
+    "hash_after": "9e9f01ff209a77d102867429795c6bf06a90d5193a981e03706f4704397d3416",
+    "diff_summary": {
+      "lines_added": 356,
+      "lines_removed": 18,
+      "filesize_before": 0,
+      "filesize_after": 7578821,
+      "key_changes": [
+        "Contains 67 function(s)",
+        "Contains 92 class(s)",
+        "Contains 939 import(s)",
+        "Contains 137 shebang/executable(s)"
+      ]
+    },
+    "trigger": "scheduled-check",
+    "blockchain_block": 13368
+  },
+  {
+    "id": 271,
+    "timestamp": "2026-11-13T18:01:01.742246+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_code_changelog.json",
+    "action": "MODIFY",
+    "hash_before": "54b2e070d4cc9281926bfc59f413896a0bcd92da38422ef062235db41e2b29ad",
+    "hash_after": "87b7fdc1207ec9354a591cea57c64bee78982648fe5a2b67a43fd6635826fdf3",
+    "diff_summary": {
+      "lines_added": 669,
+      "lines_removed": 0,
+      "filesize_before": 0,
+      "filesize_after": 184419,
+      "key_changes": []
+    },
+    "trigger": "scheduled-check (auto)",
+    "blockchain_block": null
+  },
+  {
+    "id": 272,
+    "timestamp": "2026-11-13T18:01:02.146590+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_blockchain.json",
+    "action": "MODIFY",
+    "hash_before": "2baad182ecb6ac5924057ac246348e93bf9b1d5cae1d68fba9457e9c6b36dfc6",
+    "hash_after": "7fb9e32f0597e5c4068f49babb485a6d28e8e118f88ba47b071fbdd82f3b058f",
+    "diff_summary": {
+      "lines_added": 1296,
+      "lines_removed": 0,
+      "filesize_before": 0,
+      "filesize_after": 6266104,
+      "key_changes": []
+    },
+    "trigger": "scheduled-check (auto)",
+    "blockchain_block": null
+  },
+  {
+    "id": 273,
+    "timestamp": "2026-11-14T18:00:37.147328+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_catalog.json",
+    "action": "MODIFY",
+    "hash_before": "9e9f01ff209a77d102867429795c6bf06a90d5193a981e03706f4704397d3416",
+    "hash_after": "ff4d20226230c48bf1a3f48740a0e8e31f972ce5989003a5f0c5a61155b9ca5c",
+    "diff_summary": {
+      "lines_added": 356,
+      "lines_removed": 18,
+      "filesize_before": 0,
+      "filesize_after": 7578821,
+      "key_changes": [
+        "Contains 67 function(s)",
+        "Contains 92 class(s)",
+        "Contains 939 import(s)",
+        "Contains 137 shebang/executable(s)"
+      ]
+    },
+    "trigger": "scheduled-check",
+    "blockchain_block": 13377
+  },
+  {
+    "id": 274,
+    "timestamp": "2026-11-14T18:00:37.541916+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_code_changelog.json",
+    "action": "MODIFY",
+    "hash_before": "87b7fdc1207ec9354a591cea57c64bee78982648fe5a2b67a43fd6635826fdf3",
+    "hash_after": "e87f814ea927712e82130cce5ff15230a144e000d9f9a3ee3eff3374b1938726",
+    "diff_summary": {
+      "lines_added": 728,
+      "lines_removed": 0,
+      "filesize_before": 0,
+      "filesize_after": 186422,
+      "key_changes": []
+    },
+    "trigger": "scheduled-check (auto)",
+    "blockchain_block": null
+  },
+  {
+    "id": 275,
+    "timestamp": "2026-11-14T18:00:37.928220+00:00",
+    "who": "cron-integrity",
+    "file": "/home/allenai/blacktech_brain/000-General/dewey_blockchain.json",
+    "action": "MODIFY",
+    "hash_before": "7fb9e32f0597e5c4068f49babb485a6d28e8e118f88ba47b071fbdd82f3b058f",
+    "hash_after": "fc17ea21fbd2a6aeb7000761253b656f75951b6acef572eae9af7adc14b72b80",
+    "diff_summary": {
+      "lines_added": 1404,
+      "lines_removed": 0,
+      "filesize_before": 0,
+      "filesize_after": 6270225,
+      "key_changes": []
+    },
+    "trigger": "scheduled-check (auto)",
+    "blockchain_block": null
   }
 ]

@@ -162,9 +162,9 @@
     "dewey_desc": "General",
     "file": "000-General/dewey_blockchain.json",
     "type": "data",
-    "size": 6225561,
-    "modified": "2026-11-07T06:01:54.855449",
-    "hash": "c5e27b9c0a86f00d2d13d208d96b18e72eadf818b50962fa67ff338e936388d5",
+    "size": 6267981,
+    "modified": "2026-11-14T06:02:50.249701",
+    "hash": "2868a5e44a331cb32c1d40e6cd7a43aa91ed50ba58be3d339f736c06ee112b74",
     "description": "[   {     \"index\": 0,     \"timestamp\": \"2026-06-23T00:00:00\",     \"action\": \"GENESIS\",     \"file\": \"\",     \"section\": \"000\",     \"dewey_class\": \"000\",",
     "internal_key": "internal:000-General/dewey_blockchain.json"
   },
@@ -214,9 +214,9 @@
     "dewey_desc": "General",
     "file": "000-General/dewey_brain_pull.py",
     "type": "code",
-    "size": 16208,
-    "modified": "2026-10-15T07:26:58.941641",
-    "hash": "0dc2590b97e8b76b9dca85c6e006774321e82b51f137026dfb10b98fd7962f73",
+    "size": 16678,
+    "modified": "2026-11-13T07:04:41.488386",
+    "hash": "2fd393fec346f0614e90a272d3c78abcf395c44944da5459700e4a616fe36a18",
     "description": "#!/usr/bin/env python3 \"\"\" Dewey Brain Pull \u2014 Google Drive \u2192 Inbox \u2192 Router \u2192 3-Way Sync =============================================================",
     "internal_key": "internal:000-General/dewey_brain_pull.py"
   },
@@ -227,9 +227,9 @@
     "dewey_desc": "General",
     "file": "000-General/dewey_catalog.json",
     "type": "data",
-    "size": 7564221,
-    "modified": "2026-11-07T06:01:39.975538",
-    "hash": "d5746dbc5f2d9c4ebf7a56fe5f1e54959753fa757694bd2b4bd28221219599e5",
+    "size": 7578821,
+    "modified": "2026-11-14T06:02:36.189610",
+    "hash": "6e6b419de65cdf484e46426832f56dd925e49fc2059dc0789fd7312f4ba19272",
     "description": "[   {     \"title\": \"BSC-T-FAM-20260623.html\",     \"section\": \"000-General\",     \"dewey\": \"000\",     \"dewey_desc\": \"General\",     \"file\": \"000-General/",
     "internal_key": "internal:000-General/dewey_catalog.json"
   },
@@ -253,9 +253,9 @@
     "dewey_desc": "General",
     "file": "000-General/dewey_code_changelog.json",
     "type": "data",
-    "size": 167634,
-    "modified": "2026-11-06T12:00:11.731128",
-    "hash": "67f0184f5503ab95f0d63e2a9e4ea23b3f9ef587451512414e2ef697e02400a1",
+    "size": 185659,
+    "modified": "2026-11-13T12:01:02.210808",
+    "hash": "a2c3121fb9bdb3619ae4f56331e6cc831dfcb37621a82d92c415041515dd9055",
     "description": "[   {     \"id\": 1,     \"timestamp\": \"2026-06-17T13:42:18.705287+00:00\",     \"who\": \"system\",     \"file\": \"/home/allenai/blacktech_brain/000-General/de",
     "internal_key": "internal:000-General/dewey_code_changelog.json"
   },
@@ -284,6 +284,19 @@
     "hash": "e592cfe49483858bb3a2d9f417077d0fa6e9a53610277edec5e0030813c31daf",
     "description": "#!/usr/bin/env python3 \"\"\"Dewey Drive Mirror Backfill \u2014 repairs stranded mirror debt.  The daily change-based sync has a documented landmine (dewey_sy",
     "internal_key": "internal:000-General/dewey_drive_backfill.py"
+  },
+  {
+    "title": "dewey_drive_list.py",
+    "section": "000-General",
+    "dewey": "000",
+    "dewey_desc": "General",
+    "file": "000-General/dewey_drive_list.py",
+    "type": "code",
+    "size": 3593,
+    "modified": "2026-11-13T07:04:30.664344",
+    "hash": "0d28c1cd599d86b02bfb0a60e8c5028d7ea759d0dd7bebfe5cbc639357bcabed",
+    "description": "#!/usr/bin/env python3 \"\"\" Paginated Drive folder listing \u2014 shared helper for the Dewey pipeline.  The `google_api.py drive search --raw-query --max N",
+    "internal_key": "internal:000-General/dewey_drive_list.py"
   },
   {
     "title": "dewey_inbox_router.py",
@@ -410,7 +423,7 @@
     "file": "000-General/dewey_trash_log.json",
     "type": "data",
     "size": 168947,
-    "modified": "2026-11-07T03:00:21.879151",
+    "modified": "2026-11-14T03:00:58.604374",
     "hash": "5f5417f846accb79477af7a9d75a52632ff3bf8edf62f50bf4964d33c6788a15",
     "description": "[   {     \"file\": \"697-HVAC/INDEX.md\",     \"deleted_at\": \"2026-06-25T11:31:36.366572\",     \"purge_due\": \"2026-08-09T11:31:36.366595\",     \"status\": \"p",
     "internal_key": "internal:000-General/dewey_trash_log.json"
@@ -113633,6 +113646,19 @@
     "internal_key": "internal:900-History_Geography/2026-10_project_history_report.md"
   },
   {
+    "title": "2026-11-08_project_history_report.md",
+    "section": "900-History_Geography",
+    "dewey": "900",
+    "dewey_desc": "History & Geography",
+    "file": "900-History_Geography/2026-11-08_project_history_report.md",
+    "type": "text",
+    "size": 3047,
+    "modified": "2026-11-08T11:00:59.723339",
+    "hash": "e8302fe8727b385fee3ebe44ce7fa7a9accae4415e7c9299e5026e52bf8c481c",
+    "description": "# Project History Report \u2014 Week of 2026-11-08 (November MTD)  Generated: 2026-11-08 11:00 CST (weekly 900-History_Geography / Project Historian agent)",
+    "internal_key": "internal:900-History_Geography/2026-11-08_project_history_report.md"
+  },
+  {
     "title": "2026-11_project_history_report.md",
     "section": "900-History_Geography",
     "dewey": "900",
@@ -113652,9 +113678,9 @@
     "dewey_desc": "History & Geography",
     "file": "900-History_Geography/INDEX.md",
     "type": "text",
-    "size": 459,
-    "modified": "2026-11-01T11:00:57.907386",
-    "hash": "e28786c5e8c1fab995088aa35784e688e41bd56af749f69de6163a5eb18aba47",
+    "size": 550,
+    "modified": "2026-11-08T11:01:01.099348",
+    "hash": "7da9f16f57a3ed2be6899dbce29320381fef51ef14d8fa33c86682e834af6ce1",
     "description": "# 900-History Geography  > History, Geography, Biography \u2014 company history, project timelines, travel, maps  ## Contents  ## Project history reports (",
     "internal_key": "internal:900-History_Geography/INDEX.md"
   },
@@ -129909,6 +129935,19 @@
     "internal_key": "internal:_archive/Dewey Brain/000-General/Backups/2026-06-14_020001/scripts/lib/pycparser/ast_transforms.py"
   },
   {
+    "title": "audit_after.txt",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/tmp_stale_2026-11-08/dewey_backfill_logs/audit_after.txt",
+    "type": "text",
+    "size": 1614,
+    "modified": "2026-11-04T06:25:13.696222",
+    "hash": "ee8d569180e5bf0728d95bef6bb076e4d0d65a0a7070c88459b51f7a62e2ebd9",
+    "description": "/home/allenai/.hermes/profiles/derrell-black/home/.local/lib/python3.11/site-packages/google/api_core/_python_version_support.py:255: FutureWarning: Y",
+    "internal_key": "internal:_archive/tmp_stale_2026-11-08/dewey_backfill_logs/audit_after.txt"
+  },
+  {
     "title": "audit_log.json",
     "section": "_archive",
     "dewey": "_archive",
@@ -130050,6 +130089,19 @@
     "hash": "879648ccb73a0455579c6c9cf713ea656512eea1b2ef21520ea5deebc49af33e",
     "description": "import ctypes, ctypes.util, operator, sys from . import model  if sys.version_info < (3,):     bytechr = chr else:     unicode = str     long = int   ",
     "internal_key": "internal:_archive/Dewey Brain/000-General/Backups/2026-06-14_020001/scripts/lib/cffi/backend_ctypes.py"
+  },
+  {
+    "title": "backfill_run.txt",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/tmp_stale_2026-11-08/dewey_backfill_logs/backfill_run.txt",
+    "type": "text",
+    "size": 2602,
+    "modified": "2026-11-04T06:24:59.640726",
+    "hash": "d1dd883589192f4dd80faf17a058b5b40b3feb7199ccfa40cb9800d3d876d4ae",
+    "description": "/home/allenai/.hermes/profiles/derrell-black/home/.local/lib/python3.11/site-packages/google/api_core/_python_version_support.py:255: FutureWarning: Y",
+    "internal_key": "internal:_archive/tmp_stale_2026-11-08/dewey_backfill_logs/backfill_run.txt"
   },
   {
     "title": "background.py",
@@ -130752,6 +130804,58 @@
     "hash": "acd9dbb43d176125988f0d8123d60eecfdb9e9b09bc3db5514043e0881d666b0",
     "description": "(binary/encrypted)",
     "internal_key": "internal:_archive/Blacktech Solutions Corp/_Pi_Backup/data/blacktech_core.db"
+  },
+  {
+    "title": "blacktech_core.db-shm",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/Dewey Brain/000-General/Backups/2026-06-14_020001/data/blacktech_core.db-shm",
+    "type": "file",
+    "size": 32768,
+    "modified": "2026-11-09T11:34:56.189453",
+    "hash": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+    "description": "(binary/encrypted)",
+    "internal_key": "internal:_archive/Dewey Brain/000-General/Backups/2026-06-14_020001/data/blacktech_core.db-shm"
+  },
+  {
+    "title": "blacktech_core.db-shm",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/Blacktech Solutions Corp/_Pi_Backup/data/blacktech_core.db-shm",
+    "type": "file",
+    "size": 32768,
+    "modified": "2026-11-09T11:34:56.421455",
+    "hash": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+    "description": "(binary/encrypted)",
+    "internal_key": "internal:_archive/Blacktech Solutions Corp/_Pi_Backup/data/blacktech_core.db-shm"
+  },
+  {
+    "title": "blacktech_core.db-wal",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/Dewey Brain/000-General/Backups/2026-06-14_020001/data/blacktech_core.db-wal",
+    "type": "file",
+    "size": 0,
+    "modified": "2026-11-09T11:34:56.189453",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "description": "",
+    "internal_key": "internal:_archive/Dewey Brain/000-General/Backups/2026-06-14_020001/data/blacktech_core.db-wal"
+  },
+  {
+    "title": "blacktech_core.db-wal",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/Blacktech Solutions Corp/_Pi_Backup/data/blacktech_core.db-wal",
+    "type": "file",
+    "size": 0,
+    "modified": "2026-11-09T11:34:56.421455",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "description": "",
+    "internal_key": "internal:_archive/Blacktech Solutions Corp/_Pi_Backup/data/blacktech_core.db-wal"
   },
   {
     "title": "blacktech_logo.jpg",
@@ -135707,6 +135811,32 @@
     "internal_key": "internal:_archive/Blacktech_Drive/6-Operations/Brain/000-General/dewey-constitutional.md"
   },
   {
+    "title": "dewey_692_dupcheck.py",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/tmp_stale_2026-11-08/dewey_692_dupcheck.py",
+    "type": "code",
+    "size": 1636,
+    "modified": "2026-11-04T06:18:17.329886",
+    "hash": "d716f6e9cb01e5e25472a8a00e31f6a5afe0b62e8816b4200932ca3a16de85f7",
+    "description": "#!/usr/bin/env python3 \"\"\"692 root-vs-sow duplicate audit: same title at both paths \u2014 identical bytes? Also identify non-SOW root files and which titl",
+    "internal_key": "internal:_archive/tmp_stale_2026-11-08/dewey_692_dupcheck.py"
+  },
+  {
+    "title": "dewey_audit_full.txt",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/tmp_stale_2026-11-08/dewey_audit_full.txt",
+    "type": "text",
+    "size": 4670,
+    "modified": "2026-11-04T06:16:15.793019",
+    "hash": "4393c761f0669e442846fd4bd5703b5ae0a5779752a5ae9478ff1539629c78d7",
+    "description": "/home/allenai/.hermes/profiles/derrell-black/home/.local/lib/python3.11/site-packages/google/api_core/_python_version_support.py:255: FutureWarning: Y",
+    "internal_key": "internal:_archive/tmp_stale_2026-11-08/dewey_audit_full.txt"
+  },
+  {
     "title": "dewey_blockchain.json",
     "section": "_archive",
     "dewey": "_archive",
@@ -135772,6 +135902,19 @@
     "internal_key": "internal:_archive/Blacktech_Drive/6-Operations/Brain/000-General/dewey_blockchain.py"
   },
   {
+    "title": "dewey_brain_dups.py",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/tmp_stale_2026-11-08/dewey_brain_dups.py",
+    "type": "code",
+    "size": 1013,
+    "modified": "2026-11-04T06:10:11.706277",
+    "hash": "7af085993baa672ca333cf576cc1210768568eb6169da0aa68ea1ac285574e51",
+    "description": "#!/usr/bin/env python3 \"\"\"Find case-duplicate keys INSIDE the brain (ext4 allows index.md + INDEX.md). These poison the exFAT Body mirror: only one ca",
+    "internal_key": "internal:_archive/tmp_stale_2026-11-08/dewey_brain_dups.py"
+  },
+  {
     "title": "dewey_brain_pull.py",
     "section": "_archive",
     "dewey": "_archive",
@@ -135783,6 +135926,19 @@
     "hash": "4030f0736fb58a2c0a2d999419f60e4ba0a9b57746dd0f7b5310649c62a4c8bf",
     "description": "#!/usr/bin/env python3 \"\"\" Dewey Brain Pull \u2014 Google Drive \u2192 Inbox \u2192 Router \u2192 3-Way Sync =============================================================",
     "internal_key": "internal:_archive/Dewey Brain/000-General/dewey_brain_pull.py"
+  },
+  {
+    "title": "dewey_case_scan.py",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/tmp_stale_2026-11-08/dewey_case_scan.py",
+    "type": "code",
+    "size": 1378,
+    "modified": "2026-11-04T06:09:22.217881",
+    "hash": "1f44cff0b625b97fa06c41d790e19d1588565fad24b53291df9cc971e3670442",
+    "description": "#!/usr/bin/env python3 \"\"\"Case-collision scan: Body files whose name collides case-insensitively with a Brain file of a different case (exFAT treats t",
+    "internal_key": "internal:_archive/tmp_stale_2026-11-08/dewey_case_scan.py"
   },
   {
     "title": "dewey_catalog.json",
@@ -135889,6 +136045,45 @@
     "internal_key": "internal:_archive/Dewey Brain/000-General/dewey_code_tracker.py"
   },
   {
+    "title": "dewey_cron_getjob.py",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/tmp_stale_2026-11-08/dewey_cron_getjob.py",
+    "type": "code",
+    "size": 434,
+    "modified": "2026-11-04T06:31:20.226855",
+    "hash": "5fc7a390d45d0169fa0a71e2a8cdf57487c8b406117160e293f350ff786a9f38",
+    "description": "#!/usr/bin/env python3 \"\"\"Print the full prompt of the Dewey 3-Way Mirror Sync cron job (a158fa374c75).\"\"\" import json  jobs = json.load(open('/home/a",
+    "internal_key": "internal:_archive/tmp_stale_2026-11-08/dewey_cron_getjob.py"
+  },
+  {
+    "title": "dewey_cron_inspect.py",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/tmp_stale_2026-11-08/dewey_cron_inspect.py",
+    "type": "code",
+    "size": 1151,
+    "modified": "2026-11-04T06:09:22.217881",
+    "hash": "d5bcaf07b4e7917365f9f755bcb6662a87d6995a65060e30b3904a5a7115aa6e",
+    "description": "#!/usr/bin/env python3 \"\"\"Inspect Dewey-related cron jobs in the active profile + GitHub archive state.\"\"\" import json, subprocess  jobs = json.load(o",
+    "internal_key": "internal:_archive/tmp_stale_2026-11-08/dewey_cron_inspect.py"
+  },
+  {
+    "title": "dewey_cron_newprompt.txt",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/tmp_stale_2026-11-08/dewey_cron_newprompt.txt",
+    "type": "text",
+    "size": 862,
+    "modified": "2026-11-04T06:31:29.918683",
+    "hash": "10f1e3252420d7aa68ec97dff8d561bac757c69d97b13722f8f06e244f8bb62e",
+    "description": "Sync the Dewey 3-way mirror system per the Dewey Constitutional:  1. **Brain \u2192 Google Drive:** Run `cd /home/allenai/blacktech_brain/000-General && py",
+    "internal_key": "internal:_archive/tmp_stale_2026-11-08/dewey_cron_newprompt.txt"
+  },
+  {
     "title": "dewey_dashboard.py",
     "section": "_archive",
     "dewey": "_archive",
@@ -135900,6 +136095,45 @@
     "hash": "b50f0f65e21a1786add77389f643a3fcbbdc002163f728bdf977e363374fd352",
     "description": "#!/usr/bin/env python3 \"\"\" \ud83e\udde0 Dewey Library Dashboard \u2014 3-Tier Knowledge System Port 8096 \u2014 Brain (Google Drive) \u2192 Body (Internal Drive) \u2192 Archive (Git",
     "internal_key": "internal:_archive/Dewey Library/000-General/dewey_dashboard.py"
+  },
+  {
+    "title": "dewey_drive_692_count.py",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/tmp_stale_2026-11-08/dewey_drive_692_count.py",
+    "type": "code",
+    "size": 1216,
+    "modified": "2026-11-04T06:17:21.929493",
+    "hash": "9c18fe5b48187f672887970d5c53890e65b3bc3f2e4b2a96f6f88f255013561a",
+    "description": "#!/usr/bin/env python3 \"\"\"Count files (flat, non-trashed) in the Drive 692-Auxiliary_Practices folder, including how many SOWs, to size the mirror deb",
+    "internal_key": "internal:_archive/tmp_stale_2026-11-08/dewey_drive_692_count.py"
+  },
+  {
+    "title": "dewey_drive_697.py",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/tmp_stale_2026-11-08/dewey_drive_697.py",
+    "type": "code",
+    "size": 1291,
+    "modified": "2026-11-04T06:11:45.579010",
+    "hash": "73a44e03da029856eed80a7e11f103b61dcf5c723dfa02e8bd278561b73a906a",
+    "description": "#!/usr/bin/env python3 \"\"\"List files in the Drive 697-HVAC and 690-Building_Construction Dewey folders.\"\"\" import importlib.util, os  spec = importlib",
+    "internal_key": "internal:_archive/tmp_stale_2026-11-08/dewey_drive_697.py"
+  },
+  {
+    "title": "dewey_dry.txt",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/tmp_stale_2026-11-08/dewey_dry.txt",
+    "type": "text",
+    "size": 83037,
+    "modified": "2026-10-31T06:05:48.345902",
+    "hash": "69854b243f5ea592e7abc6f681320fec11e669b985819193de6f3df8f5e51af1",
+    "description": "sending incremental file list deleting 600-Religion/Theology/hood_financial_scriptures.md deleting 600-Religion/Theology/ deleting 600-Religion/ 000-G",
+    "internal_key": "internal:_archive/tmp_stale_2026-11-08/dewey_dry.txt"
   },
   {
     "title": "dewey_inbox_router.py",
@@ -136084,6 +136318,19 @@
     "internal_key": "internal:_archive/Blacktech_Drive/6-Operations/Brain/000-General/dewey_sync.py"
   },
   {
+    "title": "dewey_sync_errors",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/tmp_stale_2026-11-08/dewey_sync_errors",
+    "type": "file",
+    "size": 0,
+    "modified": "2026-11-01T03:00:57.845939",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "description": "",
+    "internal_key": "internal:_archive/tmp_stale_2026-11-08/dewey_sync_errors"
+  },
+  {
     "title": "dewey_trash_log.json",
     "section": "_archive",
     "dewey": "_archive",
@@ -136173,6 +136420,19 @@
     "hash": "10351437099e0be5fa95b2dbc2719b3324839332c4dc082d79f06e37489d310a",
     "description": "[2026-06-16 08:49:13] === Pi \u2192 Drive Backup START === [2026-06-16 08:49:57] Databases: OK \u2014 <3>ERROR : Using --filter is recommended instead of both -",
     "internal_key": "internal:_archive/Blacktech Solutions Corp/_Pi_Backup/logs/drive_sync.log"
+  },
+  {
+    "title": "dryrun.txt",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/tmp_stale_2026-11-08/dewey_backfill_logs/dryrun.txt",
+    "type": "text",
+    "size": 3408,
+    "modified": "2026-11-04T06:20:41.324825",
+    "hash": "4353de77d7eacb5587954c900619e0dd2f6b3aca987914d190f8706c8d7cca51",
+    "description": "/home/allenai/.hermes/profiles/derrell-black/home/.local/lib/python3.11/site-packages/google/api_core/_python_version_support.py:255: FutureWarning: Y",
+    "internal_key": "internal:_archive/tmp_stale_2026-11-08/dewey_backfill_logs/dryrun.txt"
   },
   {
     "title": "dual-model-pipeline-master-template.py",
@@ -136862,6 +137122,58 @@
     "hash": "cfce574665859440b47776b44eb60b35948524a98340256b5705c58a4963a1c5",
     "description": "(binary/encrypted)",
     "internal_key": "internal:_archive/Blacktech Solutions Corp/_Pi_Backup/data/field_tracker.db"
+  },
+  {
+    "title": "field_tracker.db-shm",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/Dewey Brain/000-General/Backups/2026-06-14_020001/data/field_tracker.db-shm",
+    "type": "file",
+    "size": 32768,
+    "modified": "2026-11-09T11:34:56.185453",
+    "hash": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+    "description": "(binary/encrypted)",
+    "internal_key": "internal:_archive/Dewey Brain/000-General/Backups/2026-06-14_020001/data/field_tracker.db-shm"
+  },
+  {
+    "title": "field_tracker.db-shm",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/Blacktech Solutions Corp/_Pi_Backup/data/field_tracker.db-shm",
+    "type": "file",
+    "size": 32768,
+    "modified": "2026-11-09T11:34:56.421455",
+    "hash": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+    "description": "(binary/encrypted)",
+    "internal_key": "internal:_archive/Blacktech Solutions Corp/_Pi_Backup/data/field_tracker.db-shm"
+  },
+  {
+    "title": "field_tracker.db-wal",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/Dewey Brain/000-General/Backups/2026-06-14_020001/data/field_tracker.db-wal",
+    "type": "file",
+    "size": 0,
+    "modified": "2026-11-09T11:34:56.185453",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "description": "",
+    "internal_key": "internal:_archive/Dewey Brain/000-General/Backups/2026-06-14_020001/data/field_tracker.db-wal"
+  },
+  {
+    "title": "field_tracker.db-wal",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/Blacktech Solutions Corp/_Pi_Backup/data/field_tracker.db-wal",
+    "type": "file",
+    "size": 0,
+    "modified": "2026-11-09T11:34:56.421455",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "description": "",
+    "internal_key": "internal:_archive/Blacktech Solutions Corp/_Pi_Backup/data/field_tracker.db-wal"
   },
   {
     "title": "field_tracker.log",
@@ -141438,6 +141750,19 @@
     "hash": "30723b3356f6d82551df5678703a1fc0b4fb671ff824bc2529f31c673172eda8",
     "description": "\"\"\"Decorators handling min- and max- widths and heights.\"\"\"  import functools   def handle_min_max_width(function):     \"\"\"Decorate a function setting",
     "internal_key": "internal:_archive/Dewey Brain/000-General/Backups/2026-06-14_020001/scripts/lib/weasyprint/layout/min_max.py"
+  },
+  {
+    "title": "missing_before.txt",
+    "section": "_archive",
+    "dewey": "_archive",
+    "dewey_desc": "Unknown",
+    "file": "_archive/tmp_stale_2026-11-08/dewey_backfill_logs/missing_before.txt",
+    "type": "text",
+    "size": 3408,
+    "modified": "2026-11-04T06:20:41.444818",
+    "hash": "4353de77d7eacb5587954c900619e0dd2f6b3aca987914d190f8706c8d7cca51",
+    "description": "/home/allenai/.hermes/profiles/derrell-black/home/.local/lib/python3.11/site-packages/google/api_core/_python_version_support.py:255: FutureWarning: Y",
+    "internal_key": "internal:_archive/tmp_stale_2026-11-08/dewey_backfill_logs/missing_before.txt"
   },
   {
     "title": "mklabels.py",

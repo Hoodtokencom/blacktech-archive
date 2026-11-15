@@ -102,25 +102,33 @@ def run_cmd(cmd, timeout=60):
 
 
 def list_drive_files(folder_id):
-    """List all files in a Google Drive folder.
+    """List all files in a Google Drive folder — COMPLETE, paginated.
 
     Returns the file list, or None when the listing FAILED. An empty folder and a failed
     listing are not the same thing: treating a failure as 'no files' made every section
     look in-sync and the whole pull report a false green.
+
+    PAGINATION FIX (2026-11-13): this used to shell out to
+    `google_api.py drive search --raw-query --max 1000`. Drive hard-caps pageSize
+    at 1000 and that CLI path has NO pageToken loop, so any section folder with
+    more than 1000 files was unlistable past the first 1000 — the report printed
+    "in sync (1000 files)" while ~4,543 Drive files in 692-Auxiliary_Practices
+    were structurally invisible to every pull. The paginated helper
+    (dewey_drive_list.list_drive_files_complete) walks nextPageToken pages and
+    reuses google_api.py's canonical auth (same token file + refresh write-back).
+
+    'and trashed = false' is REQUIRED: files.list happily returns trashed items when the
+    query omits the flag, so anything ever trashed on Drive stayed permanently "missing"
+    from Body and re-downloaded + re-routed on EVERY pull (the Sept 20 leftovers).
     """
-    # 'and trashed = false' is REQUIRED: files.list happily returns trashed items when the
-    # query omits the flag, so anything ever trashed on Drive stayed permanently "missing"
-    # from Body and re-downloaded + re-routed on EVERY pull (the Sept 20 leftovers).
-    cmd = f'{GAPI} drive search "\'{folder_id}\' in parents and trashed = false" --raw-query --max 1000'
-    stdout, code = run_cmd(cmd, timeout=60)
-    if code != 0:
-        print(f"  ⚠️  Drive search failed for folder {folder_id}: {stdout[:200] or f'(exit {code})'}")
+    sys.path.insert(0, os.path.join(BRAIN_DIR, "000-General"))
+    from dewey_drive_list import list_drive_files_complete
+
+    files = list_drive_files_complete(folder_id)
+    if files is None:
+        print(f"  ⚠️  Drive listing failed for folder {folder_id}", file=sys.stderr)
         return None
-    try:
-        return json.loads(stdout) if stdout else []
-    except json.JSONDecodeError:
-        print(f"  ⚠️  Could not parse Drive results: {stdout[:200]}")
-        return None
+    return files
 
 
 def list_body_files(section_dir):
