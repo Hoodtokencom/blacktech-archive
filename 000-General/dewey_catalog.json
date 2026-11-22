@@ -162,9 +162,9 @@
     "dewey_desc": "General",
     "file": "000-General/dewey_blockchain.json",
     "type": "data",
-    "size": 6267981,
-    "modified": "2026-11-14T06:02:50.249701",
-    "hash": "2868a5e44a331cb32c1d40e6cd7a43aa91ed50ba58be3d339f736c06ee112b74",
+    "size": 6295719,
+    "modified": "2026-11-21T06:02:59.414265",
+    "hash": "7e555f0a748831b23972425ec987068890aa3afbb67881a600c6367ba20ceb41",
     "description": "[   {     \"index\": 0,     \"timestamp\": \"2026-06-23T00:00:00\",     \"action\": \"GENESIS\",     \"file\": \"\",     \"section\": \"000\",     \"dewey_class\": \"000\",",
     "internal_key": "internal:000-General/dewey_blockchain.json"
   },
@@ -227,9 +227,9 @@
     "dewey_desc": "General",
     "file": "000-General/dewey_catalog.json",
     "type": "data",
-    "size": 7578821,
-    "modified": "2026-11-14T06:02:36.189610",
-    "hash": "6e6b419de65cdf484e46426832f56dd925e49fc2059dc0789fd7312f4ba19272",
+    "size": 7579490,
+    "modified": "2026-11-21T06:02:45.422145",
+    "hash": "49f8aa77e291ee3aa96e781be0a3b411bb1f68e5ea6cb99c1bd0eaa131b1c0ac",
     "description": "[   {     \"title\": \"BSC-T-FAM-20260623.html\",     \"section\": \"000-General\",     \"dewey\": \"000\",     \"dewey_desc\": \"General\",     \"file\": \"000-General/",
     "internal_key": "internal:000-General/dewey_catalog.json"
   },
@@ -253,9 +253,9 @@
     "dewey_desc": "General",
     "file": "000-General/dewey_code_changelog.json",
     "type": "data",
-    "size": 185659,
-    "modified": "2026-11-13T12:01:02.210808",
-    "hash": "a2c3121fb9bdb3619ae4f56331e6cc831dfcb37621a82d92c415041515dd9055",
+    "size": 199682,
+    "modified": "2026-11-20T12:00:23.853590",
+    "hash": "66141d2bf27940995bf9d4252770f7f295b4902dcf0fe60ca66e9ad8fd751640",
     "description": "[   {     \"id\": 1,     \"timestamp\": \"2026-06-17T13:42:18.705287+00:00\",     \"who\": \"system\",     \"file\": \"/home/allenai/blacktech_brain/000-General/de",
     "internal_key": "internal:000-General/dewey_code_changelog.json"
   },
@@ -423,7 +423,7 @@
     "file": "000-General/dewey_trash_log.json",
     "type": "data",
     "size": 168947,
-    "modified": "2026-11-14T03:00:58.604374",
+    "modified": "2026-11-21T03:00:54.225029",
     "hash": "5f5417f846accb79477af7a9d75a52632ff3bf8edf62f50bf4964d33c6788a15",
     "description": "[   {     \"file\": \"697-HVAC/INDEX.md\",     \"deleted_at\": \"2026-06-25T11:31:36.366572\",     \"purge_due\": \"2026-08-09T11:31:36.366595\",     \"status\": \"p",
     "internal_key": "internal:000-General/dewey_trash_log.json"
@@ -113659,6 +113659,19 @@
     "internal_key": "internal:900-History_Geography/2026-11-08_project_history_report.md"
   },
   {
+    "title": "2026-11-15_project_history_report.md",
+    "section": "900-History_Geography",
+    "dewey": "900",
+    "dewey_desc": "History & Geography",
+    "file": "900-History_Geography/2026-11-15_project_history_report.md",
+    "type": "text",
+    "size": 3580,
+    "modified": "2026-11-15T11:01:45.106879",
+    "hash": "1201aeca4e20261c1da76463e63b939f40572668b2bdf38a7b88cd54616b3dfe",
+    "description": "# Project History Report \u2014 Week of 2026-11-15 (November MTD)  Generated: 2026-11-15 11:01 CST (weekly 900-History_Geography / Project Historian agent)",
+    "internal_key": "internal:900-History_Geography/2026-11-15_project_history_report.md"
+  },
+  {
     "title": "2026-11_project_history_report.md",
     "section": "900-History_Geography",
     "dewey": "900",
@@ -113678,9 +113691,9 @@
     "dewey_desc": "History & Geography",
     "file": "900-History_Geography/INDEX.md",
     "type": "text",
-    "size": 550,
-    "modified": "2026-11-08T11:01:01.099348",
-    "hash": "7da9f16f57a3ed2be6899dbce29320381fef51ef14d8fa33c86682e834af6ce1",
+    "size": 642,
+    "modified": "2026-11-15T11:01:41.722859",
+    "hash": "af12d0c926d8a21844cb080642ed004aa5d549b655e3fd6ac3c6d149465d1f4a",
     "description": "# 900-History Geography  > History, Geography, Biography \u2014 company history, project timelines, travel, maps  ## Contents  ## Project history reports (",
     "internal_key": "internal:900-History_Geography/INDEX.md"
   },
@@ -130813,7 +130826,7 @@
     "file": "_archive/Dewey Brain/000-General/Backups/2026-06-14_020001/data/blacktech_core.db-shm",
     "type": "file",
     "size": 32768,
-    "modified": "2026-11-09T11:34:56.189453",
+    "modified": "2026-11-18T07:01:31.798333",
     "hash": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
     "description": "(binary/encrypted)",
     "internal_key": "internal:_archive/Dewey Brain/000-General/Backups/2026-06-14_020001/data/blacktech_core.db-shm"
@@ -130826,7 +130839,7 @@
     "file": "_archive/Blacktech Solutions Corp/_Pi_Backup/data/blacktech_core.db-shm",
     "type": "file",
     "size": 32768,
-    "modified": "2026-11-09T11:34:56.421455",
+    "modified": "2026-11-18T07:01:31.802333",
     "hash": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
     "description": "(binary/encrypted)",
     "internal_key": "internal:_archive/Blacktech Solutions Corp/_Pi_Backup/data/blacktech_core.db-shm"
