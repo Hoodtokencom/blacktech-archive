@@ -4503,5 +4503,12 @@
     "deleted_at": "2026-11-05T03:01:00.601093",
     "purge_due": "2026-12-20T03:01:00.601114",
     "status": "pending"
+  },
+  {
+    "file": "000-General/__pycache__/dewey_drive_list.cpython-311.pyc",
+    "deleted_at": "2026-11-25T03:00:32.370416",
+    "purge_due": "2027-01-09T03:00:32.370443",
+    "status": "restored",
+    "restored_at": "2026-11-26T03:01:00.749829"
   }
 ]
